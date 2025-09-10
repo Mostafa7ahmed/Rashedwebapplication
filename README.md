@@ -65,7 +65,7 @@ src/
 
 ## ⚙️ Prerequisites
 Before running the project, make sure you have installed:  
-- [Node.js](https://nodejs.org/) (v18 or higher)  
+- [Node.js](https://nodejs.org/) (v20 or higher)  
 - [Angular CLI](https://angular.dev/tools/cli) (v20)  
 
 ---
